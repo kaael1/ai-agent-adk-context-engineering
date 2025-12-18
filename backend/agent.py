@@ -18,7 +18,7 @@ from .types import AgentResponse, ChatRequest, Message, PromoData, TransferState
 logger = logging.getLogger("send_money_agent")
 
 PROMO_IMAGE_URL = "https://cdn.prod.website-files.com/663002023d3d42ffa6937084/692e0e7ee90ceebca6e1077c_home-troca.avif"
-PROMO_LINK = "https://www.felixpago.com"
+PROMO_LINK = "#"
 
 SYSTEM_INSTRUCTION = f"""
 You are a helpful, professional, and friendly Send Money Agent.
